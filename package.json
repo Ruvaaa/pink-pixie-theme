@@ -2,7 +2,7 @@
   "name": "fairy-pink-dark",
   "displayName": "Fairy Pink Dark",
   "description": "A dreamy dark VS Code theme with soft fairy-pink accents.",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "icon": "icon.png",
   "publisher": "Ruvaaaaaa",
   "repository": {
@@ -21,7 +21,7 @@
     "dark pink"
   ],
   "engines": {
-    "vscode": "^1.138.0"
+    "vscode": "^1.131.0"
   },
   "categories": [
     "Themes"
