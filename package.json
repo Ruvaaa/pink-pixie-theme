@@ -1,8 +1,8 @@
 {
   "name": "fairy-pink-dark",
-  "displayName": "Fairy Pink Dark",
-  "description": "A dreamy dark VS Code theme with soft fairy-pink accents.",
-  "version": "0.0.4",
+  "displayName": "Fairy Pink",
+  "description": "Fairy-inspired VS Code themes in midnight dark and soft light palettes.",
+  "version": "0.0.7",
   "icon": "icon.png",
   "publisher": "Ruvaaaaaa",
   "repository": {
@@ -13,6 +13,7 @@
     "theme",
     "pink",
     "dark theme",
+    "light theme",
     "pink theme",
     "fairy",
     "fairy pink",
@@ -30,8 +31,13 @@
     "themes": [
       {
         "label": "Pink Pixie",
-        "uiTheme": "hc-black",
+        "uiTheme": "vs-dark",
         "path": "./themes/Pink Pixie-color-theme.json"
+      },
+      {
+        "label": "Pink Pixie Light",
+        "uiTheme": "vs",
+        "path": "./themes/Pink Pixie Light-color-theme.json"
       }
     ]
   }
