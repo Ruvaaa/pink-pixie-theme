@@ -2,10 +2,6 @@
 
 Fairy-inspired VS Code themes in midnight dark and soft light palettes, with orchid-pink and cyan accents. ✨
 
-## Preview
-
-![Fairy Pink Preview](./preview.png)
-
 ## Features
 
 - Two coordinated themes: Pink Pixie for midnight dark and Pink Pixie Light for daytime
