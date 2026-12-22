@@ -1,11 +1,12 @@
 # Fairy Pink
 
-Fairy-inspired VS Code themes in midnight dark and soft light palettes, with orchid-pink and cyan accents. ✨
+Fairy-inspired VS Code themes in dark and light palettes, with pink, purple, and cyan accents. ✨
 
 ## Features
 
-- Two coordinated themes: Pink Pixie for midnight dark and Pink Pixie Light for daytime
-- Indigo, pastel pink, orchid, violet, and cyan accents
+- Four themes: Pink Pixie and Purple Pixie, each in dark and light variants
+- Pink Pixie uses a plum-black, blush, berry, and cyan palette
+- Purple Pixie keeps the original midnight-indigo and soft-light palettes
 - High-contrast syntax highlighting
 - Luminous pink and cyan focus accents
 - Designed for comfortable everyday coding
@@ -13,9 +14,9 @@ Fairy-inspired VS Code themes in midnight dark and soft light palettes, with orc
 
 ## Theme
 
-**Themes:** Pink Pixie and Pink Pixie Light
+**Themes:** Pink Pixie, Pink Pixie Light, Purple Pixie, and Purple Pixie Light
 
-Pink Pixie pairs a deep indigo night with glowing cyan highlights, vivid orchid accents, and soft pastel-pink details. Pink Pixie Light reimagines the same palette with muted lavender-blush surfaces and deeper, readable accents.
+Pink Pixie follows the dark plum-black, blush, berry, and cyan reference palette. Its light variant pairs soft blush surfaces with deep berry accents. Purple Pixie preserves the original deep indigo night palette, and Purple Pixie Light preserves its coordinated lavender-blush daytime palette.
 
 ## Installation
 
@@ -34,7 +35,7 @@ or install it directly from the Visual Studio Code Marketplace.
 3. Press `F5` to launch the Extension Development Host.
 4. Open the Command Palette.
 5. Search for `Preferences: Color Theme`.
-6. Select **Pink Pixie** or **Pink Pixie Light**.
+6. Select **Pink Pixie**, **Pink Pixie Light**, **Purple Pixie**, or **Purple Pixie Light**.
 
 ## Recommended For
 

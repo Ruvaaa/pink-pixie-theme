@@ -1,8 +1,8 @@
 {
   "name": "fairy-pink-dark",
   "displayName": "Fairy Pink",
-  "description": "Fairy-inspired VS Code themes in midnight dark and soft light palettes.",
-  "version": "0.0.8",
+  "description": "Fairy-inspired Pink Pixie and Purple Pixie VS Code themes in dark and light palettes.",
+  "version": "0.0.9",
   "icon": "icon.png",
   "publisher": "Ruvaaaaaa",
   "repository": {
@@ -12,9 +12,12 @@
   "keywords": [
     "theme",
     "pink",
+    "purple",
     "dark theme",
     "light theme",
     "pink theme",
+    "purple theme",
+    "purple pixie",
     "fairy",
     "fairy pink",
     "cute theme",
@@ -38,6 +41,16 @@
         "label": "Pink Pixie Light",
         "uiTheme": "vs",
         "path": "./themes/Pink Pixie Light-color-theme.json"
+      },
+      {
+        "label": "Purple Pixie",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Purple Pixie-color-theme.json"
+      },
+      {
+        "label": "Purple Pixie Light",
+        "uiTheme": "vs",
+        "path": "./themes/Purple Pixie Light-color-theme.json"
       }
     ]
   }

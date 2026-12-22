@@ -6,6 +6,10 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ## [Unreleased]
 
+- Added Purple Pixie and Purple Pixie Light as copies of the previous Pink Pixie palettes
+- Reworked Pink Pixie with the plum-black, blush, berry, and cyan reference palette
+- Reworked Pink Pixie Light with a muted, coordinated blush-and-berry palette
+- Updated the README for all four available themes
 - Refined the theme with a cohesive midnight-plum palette
 - Aligned colors to the indigo, electric cyan, and orchid-pink reference palette
 - Improved editor, terminal, activity bar, tab, and chat contrast
